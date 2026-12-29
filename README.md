@@ -2,6 +2,10 @@
 
 Type the name on a medicine box and see what's in it and why it's used. It covers brands from India, the US, Canada and Europe, about 285,000 entries in total.
 
+**Try it: [whatisthismedicine.vercel.app](https://whatisthismedicine.vercel.app)**
+
+The server sleeps when nobody is using it, so the first search can take a few seconds.
+
 ![Becosules open at the help desk](docs/screenshot.jpg)
 
 You can also add a few medicines to a strip and check them against each other. The app looks for each pair in the official US drug labels and shows you the passage it found. If there is no label to read, it says so.
