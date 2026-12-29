@@ -74,20 +74,7 @@ type Gap struct {
 // AuditUses checks the n ingredients found in the most Indian medicines. It
 // returns those without a use, and how many it could not check.
 func (e *Engine) AuditUses(ctx context.Context, n int) (gaps []Gap, unchecked int) {
-	count := map[string]int{}
-	for _, it := range e.catalog.items {
-		if it.Country == "India" {
-			for _, c := range it.Contents {
-				count[c.Name]++
-			}
-		}
-	}
-	var all []Gap
-	for name, c := range count {
-		all = append(all, Gap{name, c})
-	}
-	slices.SortFunc(all, func(a, b Gap) int { return cmp.Or(cmp.Compare(b.Medicines, a.Medicines), cmp.Compare(a.Name, b.Name)) })
-	all = all[:min(n, len(all))]
+	all := e.common(n)
 	state := make([]int, len(all))
 	parallel(len(all), func(i int) error {
 		med, _, err := e.Medicine(ctx, "gn:"+all[i].Name)
@@ -107,4 +94,22 @@ func (e *Engine) AuditUses(ctx context.Context, n int) (gaps []Gap, unchecked in
 		}
 	}
 	return gaps, unchecked
+}
+
+// common lists the n ingredients found in the most Indian medicines.
+func (e *Engine) common(n int) []Gap {
+	count := map[string]int{}
+	for _, it := range e.catalog.items {
+		if it.Country == "India" {
+			for _, c := range it.Contents {
+				count[c.Name]++
+			}
+		}
+	}
+	var all []Gap
+	for name, c := range count {
+		all = append(all, Gap{name, c})
+	}
+	slices.SortFunc(all, func(a, b Gap) int { return cmp.Or(cmp.Compare(b.Medicines, a.Medicines), cmp.Compare(a.Name, b.Name)) })
+	return all[:min(n, len(all))]
 }

@@ -1,9 +1,13 @@
 package main
 
 import (
+	"net/http"
 	"net/http/httptest"
+	"os"
+	"path/filepath"
 	"strings"
 	"testing"
+	"time"
 
 	"medcheck/engine"
 )
@@ -28,5 +32,33 @@ func TestAskWithoutOllamaIsAClearError(t *testing.T) {
 	}
 	if w := post("/api/check", `{"medicines":[]}`); w.Code != 400 {
 		t.Errorf("empty check: %d", w.Code)
+	}
+}
+
+func TestCacheIsTrimmedOldestFirst(t *testing.T) {
+	dir := t.TempDir()
+	for i, n := range []string{"old", "mid", "new"} {
+		f := filepath.Join(dir, n)
+		os.WriteFile(f, make([]byte, 100), 0o644)
+		when := time.Now().Add(time.Duration(i-5) * time.Hour)
+		os.Chtimes(f, when, when)
+	}
+	if err := (&engine.Engine{CacheDir: dir}).TrimCache(200); err != nil {
+		t.Fatal(err)
+	}
+	left, _ := os.ReadDir(dir)
+	if len(left) != 2 || left[0].Name() != "mid" || left[1].Name() != "new" {
+		t.Errorf("left %v", left)
+	}
+}
+
+func TestAtMostLetsRequestsThroughAgain(t *testing.T) {
+	h := atMost(1, func(w http.ResponseWriter, r *http.Request) { w.WriteHeader(204) })
+	for range 3 {
+		w := httptest.NewRecorder()
+		h(w, httptest.NewRequest("POST", "/", nil))
+		if w.Code != 204 {
+			t.Fatalf("got %d", w.Code)
+		}
 	}
 }

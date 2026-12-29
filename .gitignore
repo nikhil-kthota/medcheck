@@ -2,4 +2,6 @@
 node_modules/
 dist/
 *.exe
-.env
+.env*
+.vercel/
+server/vectors/

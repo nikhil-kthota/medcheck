@@ -20,7 +20,9 @@ import (
 
 type Engine struct {
 	RxNav, OpenFDA, MedlinePlus string
+	OpenFDAKey                  string // optional; raises openFDA's daily limit
 	CacheDir                    string // empty disables the disk cache
+	VectorDir                   string // vectors made ahead with "medcheck vectors"; optional
 	HTTP                        *http.Client
 	AI                          *AI
 
@@ -125,10 +127,41 @@ func writeCache(file string, body []byte) {
 	}
 }
 
+// TrimCache deletes the oldest files until the cache is no larger than max bytes.
+func (e *Engine) TrimCache(max int64) error {
+	list, err := os.ReadDir(e.CacheDir)
+	if err != nil {
+		return err
+	}
+	var files []os.FileInfo
+	var size int64
+	for _, d := range list {
+		if st, err := d.Info(); err == nil && st.Mode().IsRegular() {
+			files = append(files, st)
+			size += st.Size()
+		}
+	}
+	sort.Slice(files, func(i, j int) bool { return files[i].ModTime().Before(files[j].ModTime()) })
+	for _, f := range files {
+		if size <= max {
+			break
+		}
+		if err := os.Remove(filepath.Join(e.CacheDir, f.Name())); err != nil {
+			return err
+		}
+		size -= f.Size()
+	}
+	return nil
+}
+
 func (e *Engine) fetch(ctx context.Context, url string) ([]byte, int, error) {
 	req, err := http.NewRequestWithContext(ctx, http.MethodGet, url, nil)
 	if err != nil {
 		return nil, 0, err
+	}
+	// Basic auth keeps the key out of the URL, so it can't end up in an error or a cache name.
+	if e.OpenFDAKey != "" && strings.HasPrefix(url, e.OpenFDA) {
+		req.SetBasicAuth(e.OpenFDAKey, "")
 	}
 	res, err := e.HTTP.Do(req)
 	if err != nil {

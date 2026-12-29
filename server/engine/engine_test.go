@@ -2,6 +2,7 @@ package engine
 
 import (
 	"context"
+	"encoding/json"
 	"errors"
 	"net/http"
 	"net/http/httptest"
@@ -267,5 +268,29 @@ func TestSplitKeepsAllText(t *testing.T) {
 	text := strings.Repeat("Avoid use with warfarin. Monitor INR closely. ", 40)
 	if n := strings.Count(strings.Join(split(text), " "), "warfarin"); n < 40 {
 		t.Fatalf("lost text: %d", n)
+	}
+}
+
+func TestSlowEmbeddingCarriesOnWhereItStopped(t *testing.T) {
+	calls, broken := 0, true
+	ai := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		calls++
+		if calls == 2 && broken {
+			w.WriteHeader(500)
+			return
+		}
+		var in struct{ Input []string }
+		json.NewDecoder(r.Body).Decode(&in)
+		json.NewEncoder(w).Encode(map[string]any{"embeddings": make([][]float32, len(in.Input))})
+	}))
+	defer ai.Close()
+	e := &Engine{CacheDir: t.TempDir(), AI: &AI{URL: ai.URL, EmbedModel: "m", HTTP: ai.Client()}}
+	texts := make([]string, 40)
+	if _, err := e.embedPassages(t.Context(), texts); err == nil {
+		t.Fatal("the failure must be reported")
+	}
+	v, err := e.embedPassages(t.Context(), texts)
+	if err != nil || len(v) != 40 || calls != 3 {
+		t.Errorf("%d vectors, %d calls, %v", len(v), calls, err)
 	}
 }

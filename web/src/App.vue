@@ -49,8 +49,8 @@ const toRead = computed(() => pairs.value.filter((p) => isWarning(p.state)).leng
         <div>
           <p>In an emergency in India, call <a href="tel:112">112</a>.</p>
           <p>
-            Searches and questions stay on this computer. When you open a medicine, its ingredients are looked up in US
-            government databases, and those lookups are kept here. Your strip goes away when you close this tab.
+            Searches and questions go only to the server running this page, which doesn't save them. Medicine names are
+            looked up in US government databases, without your question. Your strip goes away when you close this tab.
           </p>
         </div>
       </details>

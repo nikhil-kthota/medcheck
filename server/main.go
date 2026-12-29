@@ -7,6 +7,7 @@
 //	medcheck find "Zerodol SP"
 //	medcheck uses 300
 //	medcheck build-list <folder with full.csv>
+//	medcheck vectors 150
 //	medcheck serve
 package main
 
@@ -33,6 +34,7 @@ func main() {
 	if err != nil {
 		log.Fatal(err)
 	}
+	e.VectorDir = "vectors"
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt)
 	defer stop()
 	args := os.Args[1:]
@@ -102,15 +104,38 @@ func main() {
 		if err := buildList(args[1], "engine/data/medicines.tsv.gz"); err != nil {
 			log.Fatal(err)
 		}
+	case len(args) == 2 && args[0] == "vectors":
+		n, _ := strconv.Atoi(args[1])
+		done, err := e.BuildVectors(ctx, n)
+		fmt.Printf("%d ingredients ready\n", done)
+		if err != nil {
+			log.Fatal(err)
+		}
 	case len(args) == 1 && args[0] == "serve":
 		serve(ctx, e)
 	default:
-		log.Fatal("usage: medcheck check <medicine> <medicine>... | ask <question> <medicine>... | eval | brands | find <name> | uses <count> | build-list <folder> | serve")
+		log.Fatal("usage: medcheck check <medicine> <medicine>... | ask <question> <medicine>... | eval | brands | find <name> | uses <count> | build-list <folder> | vectors <count> | serve")
 	}
 }
 
+// A web host sets PORT. Without it the server only answers this computer.
+var hosted = os.Getenv("PORT") != ""
+
+const hostedCache = 400 << 20
+
 func serve(ctx context.Context, e *engine.Engine) {
-	srv := &http.Server{Addr: "127.0.0.1:8090", Handler: routes(e), ReadHeaderTimeout: 5 * time.Second}
+	addr := "127.0.0.1:8090"
+	if hosted {
+		addr = ":" + os.Getenv("PORT")
+		e.OpenFDAKey = os.Getenv("OPENFDA_API_KEY")
+		go func() {
+			for {
+				e.TrimCache(hostedCache)
+				time.Sleep(10 * time.Minute)
+			}
+		}()
+	}
+	srv := &http.Server{Addr: addr, Handler: routes(e), ReadHeaderTimeout: 5 * time.Second, ReadTimeout: 15 * time.Second, IdleTimeout: 2 * time.Minute}
 	go func() {
 		<-ctx.Done()
 		c, cancel := context.WithTimeout(context.Background(), 5*time.Second)
@@ -124,6 +149,23 @@ func serve(ctx context.Context, e *engine.Engine) {
 }
 
 const maxMedicines = 12
+
+// atMost turns people away once n requests are running and none finishes soon,
+// so a crowd can't use up the server or the free medicine databases.
+func atMost(n int, h http.HandlerFunc) http.HandlerFunc {
+	slots := make(chan struct{}, n)
+	return func(w http.ResponseWriter, r *http.Request) {
+		select {
+		case slots <- struct{}{}:
+			defer func() { <-slots }()
+			h(w, r)
+		case <-time.After(20 * time.Second):
+			w.Header().Set("Retry-After", "30")
+			reply(w, 503, map[string]string{"error": "The help desk is busy, so nothing was checked. Try again in a minute."})
+		case <-r.Context().Done():
+		}
+	}
+}
 
 func routes(e *engine.Engine) http.Handler {
 	mux := http.NewServeMux()
@@ -144,7 +186,7 @@ func routes(e *engine.Engine) http.Handler {
 		}
 		reply(w, 200, e.Search(in.Query, in.Country, min(max(in.Limit, 1), 200)))
 	})
-	mux.HandleFunc("POST /api/medicine", func(w http.ResponseWriter, r *http.Request) {
+	mux.HandleFunc("POST /api/medicine", atMost(16, func(w http.ResponseWriter, r *http.Request) {
 		var in struct {
 			ID string `json:"id"`
 		}
@@ -162,9 +204,9 @@ func routes(e *engine.Engine) http.Handler {
 		default:
 			reply(w, 200, med)
 		}
-	})
+	}))
 	// POST keeps medicine lists out of URLs and logs.
-	mux.HandleFunc("POST /api/check", func(w http.ResponseWriter, r *http.Request) {
+	mux.HandleFunc("POST /api/check", atMost(8, func(w http.ResponseWriter, r *http.Request) {
 		names, _, ok := readRequest(w, r)
 		if !ok {
 			return
@@ -176,7 +218,7 @@ func routes(e *engine.Engine) http.Handler {
 			return
 		}
 		reply(w, 200, rep)
-	})
+	}))
 	// Label search can be slow, so the page asks this first and shows it at once.
 	mux.HandleFunc("POST /api/urgent", func(w http.ResponseWriter, r *http.Request) {
 		var in struct {
@@ -188,7 +230,7 @@ func routes(e *engine.Engine) http.Handler {
 		}
 		reply(w, 200, map[string]string{"urgent": engine.Urgent(in.Question)})
 	})
-	mux.HandleFunc("POST /api/ask", func(w http.ResponseWriter, r *http.Request) {
+	mux.HandleFunc("POST /api/ask", atMost(4, func(w http.ResponseWriter, r *http.Request) {
 		names, question, ok := readRequest(w, r)
 		if !ok {
 			return
@@ -201,14 +243,18 @@ func routes(e *engine.Engine) http.Handler {
 		switch {
 		case errors.Is(err, engine.ErrAI):
 			log.Print("ask failed: the local AI model is not available")
-			reply(w, 503, map[string]string{"error": "Question search needs Ollama running on this computer. Checking medicines still works.", "urgent": rep.Urgent})
+			msg := "Question search needs Ollama running on this computer. Checking medicines still works."
+			if hosted {
+				msg = "Question search isn't working right now. Checking medicines still works."
+			}
+			reply(w, 503, map[string]string{"error": msg, "urgent": rep.Urgent})
 		case err != nil:
 			log.Print("ask failed: a data source could not be read")
 			reply(w, 502, map[string]string{"error": "A drug data source could not be reached. Try again.", "urgent": rep.Urgent})
 		default:
 			reply(w, 200, rep)
 		}
-	})
+	}))
 	return mux
 }
 
