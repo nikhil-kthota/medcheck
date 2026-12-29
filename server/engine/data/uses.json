@@ -1,0 +1,776 @@
+[
+ {
+  "names": [
+   "aceclofenac"
+  ],
+  "text": "Relieves pain and inflammation in osteoarthritis, rheumatoid arthritis and ankylosing spondylitis, a type of arthritis of the spine.",
+  "source": "UK product information",
+  "title": "Preservex",
+  "url": "https://www.medicines.org.uk/emc/product/6578/smpc"
+ },
+ {
+  "names": [
+   "domperidone"
+  ],
+  "text": "Treats feeling sick and being sick (nausea and vomiting).",
+  "source": "NHS",
+  "title": "Domperidone",
+  "url": "https://www.nhs.uk/medicines/domperidone/"
+ },
+ {
+  "names": [
+   "clavulanic acid",
+   "clavulanate",
+   "potassium clavulanate"
+  ],
+  "text": "Given together with the antibiotic amoxicillin, as co-amoxiclav, to treat bacterial infections such as ear, sinus and chest infections.",
+  "source": "NHS",
+  "title": "Co-amoxiclav",
+  "url": "https://www.nhs.uk/medicines/co-amoxiclav/"
+ },
+ {
+  "names": [
+   "methylcobalamin",
+   "mecobalamin"
+  ],
+  "text": "A form of vitamin B12, used for nerve damage in the hands, feet and limbs (peripheral neuropathy).",
+  "source": "Package insert",
+  "title": "Mecobalamin 500 microgram tablets",
+  "url": "https://cdn.medpath.com/drug/instruction/20240511/24410a9e9f18cd3e775eb75d02429a5f.pdf"
+ },
+ {
+  "names": [
+   "sulbactam"
+  ],
+  "text": "Given together with an antibiotic such as cefoperazone for bacterial infections. It blocks an enzyme some bacteria use to resist the antibiotic.",
+  "source": "Pfizer product information",
+  "title": "Magnex (sulbactam and cefoperazone)",
+  "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=14800"
+ },
+ {
+  "names": [
+   "cefoperazone"
+  ],
+  "text": "An antibiotic for bacterial infections, given by injection. This document covers it combined with sulbactam.",
+  "source": "Pfizer product information",
+  "title": "Magnex (sulbactam and cefoperazone)",
+  "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=14800"
+ },
+ {
+  "names": [
+   "ambroxol",
+   "bromhexine"
+  ],
+  "text": "Helps clear mucus from the airways, as in a chesty cough.",
+  "source": "European Medicines Agency",
+  "title": "Ambroxol and bromhexine",
+  "url": "https://www.ema.europa.eu/en/medicines/human/referrals/ambroxol-bromhexine-containing-medicines"
+ },
+ {
+  "names": [
+   "nimesulide"
+  ],
+  "text": "Treats short-term pain and period pain. European regulators say to use it only as a second choice.",
+  "source": "European Medicines Agency",
+  "title": "Nimesulide",
+  "url": "https://www.ema.europa.eu/en/medicines/human/referrals/nimesulide-1"
+ },
+ {
+  "names": [
+   "ornidazole"
+  ],
+  "text": "Treats infections caused by certain parasites, such as amoebae, giardia and trichomonas, and by anaerobic bacteria.",
+  "source": "New Zealand data sheet",
+  "title": "Arrow-Ornidazole",
+  "url": "https://www.medsafe.govt.nz/profs/datasheet/a/arrowornidazoletab.pdf"
+ },
+ {
+  "names": [
+   "thiocolchicoside"
+  ],
+  "text": "A muscle relaxant added to other treatment for painful, sudden muscle tightening linked to spine problems.",
+  "source": "European Medicines Agency",
+  "title": "Thiocolchicoside",
+  "url": "https://www.ema.europa.eu/en/news/european-medicines-agency-recommends-restricting-use-thiocolchicoside-mouth-or-injection"
+ },
+ {
+  "names": [
+   "piperacillin"
+  ],
+  "text": "An antibiotic given into a vein with tazobactam for bacterial infections in adults and children over 2.",
+  "source": "UK product information",
+  "title": "Piperacillin/Tazobactam",
+  "url": "https://www.medicines.org.uk/emc/product/6526/smpc"
+ },
+ {
+  "names": [
+   "tazobactam",
+   "tazobactum"
+  ],
+  "text": "Given with the antibiotic piperacillin for bacterial infections. It blocks an enzyme some bacteria use to resist the antibiotic.",
+  "source": "UK product information",
+  "title": "Piperacillin/Tazobactam",
+  "url": "https://www.medicines.org.uk/emc/product/6526/smpc"
+ },
+ {
+  "names": [
+   "etoricoxib"
+  ],
+  "text": "Relieves symptoms of osteoarthritis and rheumatoid arthritis, in people aged 16 and over.",
+  "source": "UK product information",
+  "title": "Arcoxia",
+  "url": "https://www.medicines.org.uk/emc/product/3302/smpc"
+ },
+ {
+  "names": [
+   "serratiopeptidase"
+  ],
+  "text": "In India it is approved combined with diclofenac, for sudden pain in adults.",
+  "source": "Indian regulator's approvals (copy)",
+  "title": "Drugs approved 2006 to 2021",
+  "url": "https://thehealthmaster.com/wp-content/uploads/2022/05/List-of-Drugs-approved-since-2006-to-2021.pdf"
+ },
+ {
+  "names": [
+   "levosulpiride"
+  ],
+  "text": "Low strengths are for indigestion, nausea, vomiting and slow stomach emptying in diabetes. Higher strengths (50 and 100 mg) are for depression and schizophrenia in adults.",
+  "source": "Indian regulator's approvals (copy)",
+  "title": "Drugs approved 2006 to 2021",
+  "url": "https://thehealthmaster.com/wp-content/uploads/2022/05/List-of-Drugs-approved-since-2006-to-2021.pdf"
+ },
+ {
+  "names": [
+   "nandrolone decanoate",
+   "nandrolone"
+  ],
+  "text": "Manages anaemia caused by kidney failure.",
+  "source": "US label",
+  "title": "Nandrolone decanoate injection",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=a586b484-1b46-40b9-9508-fd28002ad383&type=display"
+ },
+ {
+  "names": [
+   "drotaverine"
+  ],
+  "text": "In India it is approved combined with aceclofenac, for muscle pain with spasm in adults.",
+  "source": "Indian regulator's approvals (copy)",
+  "title": "Drugs approved 2006 to 2021",
+  "url": "https://thehealthmaster.com/wp-content/uploads/2022/05/List-of-Drugs-approved-since-2006-to-2021.pdf"
+ },
+ {
+  "names": [
+   "voglibose"
+  ],
+  "text": "Helps control the rise in blood sugar after meals in diabetes, when diet, exercise or other diabetes medicines aren't enough.",
+  "source": "Indian regulator's approvals (copy)",
+  "title": "Drugs approved 2006 to 2021",
+  "url": "https://thehealthmaster.com/wp-content/uploads/2022/05/List-of-Drugs-approved-since-2006-to-2021.pdf"
+ },
+ {
+  "names": [
+   "trypsin",
+   "chymotrypsin",
+   "trypsin chymotrypsin",
+   "bromelain",
+   "rutoside",
+   "rutin",
+   "rutoside trihydrate"
+  ],
+  "text": "Used for swelling and inflammation after an injury. This maker's document covers trypsin and chymotrypsin combined with bromelain and rutoside.",
+  "source": "Torrent product information",
+  "title": "Chymoral BR",
+  "url": "https://www.torrentpharma.com/assets/CHYMORAL_BR_ABPI_f784483cdf.pdf"
+ },
+ {
+  "names": [
+   "betahistine"
+  ],
+  "text": "Treats the symptoms of Ménière's disease, an inner-ear condition that causes dizziness, ringing in the ears and hearing loss.",
+  "source": "NHS",
+  "title": "Betahistine",
+  "url": "https://www.nhs.uk/medicines/betahistine/"
+ },
+ {
+  "names": [
+   "cilnidipine"
+  ],
+  "text": "Treats mild to moderate high blood pressure.",
+  "source": "Torrent product information",
+  "title": "Torcilin",
+  "url": "https://www.torrentpharma.com/pi/storage/Upload/PI_Sheet/2583.pdf"
+ },
+ {
+  "names": [
+   "teneligliptin"
+  ],
+  "text": "Used with diet and exercise to improve blood sugar control in type 2 diabetes.",
+  "source": "Nigerian regulator document",
+  "title": "Tenelisign",
+  "url": "https://medex.com.bd/attachments/6iji7agv8pAfoW6aYUMicpx185DhDd/teneligliptin-prescribing-information"
+ },
+ {
+  "names": [
+   "gliclazide"
+  ],
+  "text": "Lowers high blood sugar in type 2 diabetes.",
+  "source": "NHS",
+  "title": "Gliclazide",
+  "url": "https://www.nhs.uk/medicines/gliclazide/"
+ },
+ {
+  "names": [
+   "piracetam"
+  ],
+  "text": "Used with other medicines to treat myoclonus, where muscles jerk suddenly because of a problem in the brain.",
+  "source": "UK product information",
+  "title": "Nootropil",
+  "url": "https://www.medicines.org.uk/emc/product/101129/smpc"
+ },
+ {
+  "names": [
+   "cloxacillin"
+  ],
+  "text": "An antibiotic for infections caused by staphylococcus and streptococcus bacteria.",
+  "source": "Canadian product monograph",
+  "title": "Cloxacillin sodium capsules",
+  "url": "https://pdf.hres.ca/dpd_pm/00057013.PDF"
+ },
+ {
+  "names": [
+   "citicoline"
+  ],
+  "text": "Used in adults for disturbed consciousness after a head injury, a brain operation or a recent stroke.",
+  "source": "Indian regulator's approvals (copy)",
+  "title": "Drugs approved 2006 to 2021",
+  "url": "https://thehealthmaster.com/wp-content/uploads/2022/05/List-of-Drugs-approved-since-2006-to-2021.pdf"
+ },
+ {
+  "names": [
+   "diacerein"
+  ],
+  "text": "Treats symptoms of osteoarthritis of the hip or knee.",
+  "source": "European Medicines Agency",
+  "title": "Diacerein",
+  "url": "https://www.ema.europa.eu/en/medicines/human/referrals/diacerein-containing-medicines-oral-administration"
+ },
+ {
+  "names": [
+   "oxetacaine"
+  ],
+  "text": "Combined with antacids for relief in gastritis and an inflamed food pipe.",
+  "source": "Pfizer product information",
+  "title": "Mucaine",
+  "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=14808"
+ },
+ {
+  "names": [
+   "acebrophylline"
+  ],
+  "text": "Used by adults with asthma or chronic obstructive pulmonary disease (COPD).",
+  "source": "Indian regulator's approvals (copy)",
+  "title": "Drugs approved 2006 to 2021",
+  "url": "https://thehealthmaster.com/wp-content/uploads/2022/05/List-of-Drugs-approved-since-2006-to-2021.pdf"
+ },
+ {
+  "names": [
+   "doxofylline"
+  ],
+  "text": "Used for asthma and chronic obstructive pulmonary disease (COPD).",
+  "source": "Indian regulator's approvals (copy)",
+  "title": "Drugs approved 2006 to 2021",
+  "url": "https://thehealthmaster.com/wp-content/uploads/2022/05/List-of-Drugs-approved-since-2006-to-2021.pdf"
+ },
+ {
+  "names": [
+   "roxithromycin"
+  ],
+  "text": "An antibiotic for mild to moderately severe bacterial infections, including dental infections.",
+  "source": "New Zealand data sheet",
+  "title": "Arrow-Roxithromycin",
+  "url": "https://www.medsafe.govt.nz/profs/Datasheet/a/Arrowroxithromycintab.pdf"
+ },
+ {
+  "names": [
+   "norfloxacin"
+  ],
+  "text": "An antibiotic for urinary tract infections.",
+  "source": "US label",
+  "title": "Noroxin",
+  "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2008/019384s049s050lbl.pdf"
+ },
+ {
+  "names": [
+   "etizolam"
+  ],
+  "text": "Treats anxiety that comes with depression.",
+  "source": "Indian regulator's approvals (copy)",
+  "title": "Drugs approved 2006 to 2021",
+  "url": "https://thehealthmaster.com/wp-content/uploads/2022/05/List-of-Drugs-approved-since-2006-to-2021.pdf"
+ },
+ {
+  "names": [
+   "flunarizine"
+  ],
+  "text": "Helps prevent migraine in people with frequent and severe attacks.",
+  "source": "Canadian product monograph",
+  "title": "Flunarizine",
+  "url": "https://pdf.hres.ca/dpd_pm/00010634.PDF"
+ },
+ {
+  "names": [
+   "lornoxicam"
+  ],
+  "text": "Used for osteoarthritis and rheumatoid arthritis. The injection is for short-term mild to moderate pain.",
+  "source": "Indian regulator's approvals (copy)",
+  "title": "Drugs approved 2006 to 2021",
+  "url": "https://thehealthmaster.com/wp-content/uploads/2022/05/List-of-Drugs-approved-since-2006-to-2021.pdf"
+ },
+ {
+  "names": [
+   "cinnarizine"
+  ],
+  "text": "Treats a spinning feeling (vertigo) and nausea. It is also used for travel sickness.",
+  "source": "NHS",
+  "title": "Cinnarizine",
+  "url": "https://www.nhs.uk/medicines/cinnarizine/"
+ },
+ {
+  "names": [
+   "itopride"
+  ],
+  "text": "Used for acid reflux (GERD).",
+  "source": "Indian regulator's approvals (copy)",
+  "title": "Drugs approved 2006 to 2021",
+  "url": "https://thehealthmaster.com/wp-content/uploads/2022/05/List-of-Drugs-approved-since-2006-to-2021.pdf"
+ },
+ {
+  "names": [
+   "etamsylate",
+   "ethamsylate"
+  ],
+  "text": "Reduces bleeding from small, fragile blood vessels, and heavy periods.",
+  "source": "Package insert",
+  "title": "Dicynone injection",
+  "url": "https://cdn.medpath.com/drug/instruction/20240511/01c685ecf716188b61a62a86ee938c95.pdf"
+ },
+ {
+  "names": [
+   "artemether",
+   "lumefantrine"
+  ],
+  "text": "These two are used together to treat uncomplicated malaria.",
+  "source": "CDC",
+  "title": "Artemether-lumefantrine recommendations",
+  "url": "https://www.cdc.gov/mmwr/volumes/67/wr/mm6714a4.htm"
+ },
+ {
+  "names": [
+   "arteether",
+   "alpha-beta arteether"
+  ],
+  "text": "An injection for severe malaria, including malaria affecting the brain, and for malaria that chloroquine hasn't cured.",
+  "source": "Indian regulator's approvals (copy)",
+  "title": "Drugs approved 2006 to 2021",
+  "url": "https://thehealthmaster.com/wp-content/uploads/2022/05/List-of-Drugs-approved-since-2006-to-2021.pdf"
+ },
+ {
+  "names": [
+   "glucosamine",
+   "glucosamine sulfate potassium chloride"
+  ],
+  "text": "In India it is approved combined with diacerein or ibuprofen, for osteoarthritis of the knee and hip in adults.",
+  "source": "Indian regulator's approvals (copy)",
+  "title": "Drugs approved 2006 to 2021",
+  "url": "https://thehealthmaster.com/wp-content/uploads/2022/05/List-of-Drugs-approved-since-2006-to-2021.pdf"
+ },
+ {
+  "names": [
+   "fusidic acid"
+  ],
+  "text": "Treats bacterial skin infections such as impetigo, and eye infections.",
+  "source": "NHS",
+  "title": "Fusidic acid",
+  "url": "https://www.nhs.uk/medicines/fusidic-acid/about-fusidic-acid/"
+ },
+ {
+  "names": [
+   "sodium picosulfate"
+  ],
+  "text": "A laxative used for constipation.",
+  "source": "Sheffield Children's NHS",
+  "title": "Sodium picosulfate for constipation",
+  "url": "https://library.sheffieldchildrens.nhs.uk/sodium-picosulfate-for-constipation/"
+ },
+ {
+  "names": [
+   "bilastine"
+  ],
+  "text": "Relieves allergy symptoms of the nose and eyes, and itchy hives (urticaria).",
+  "source": "Indian regulator's approvals (copy)",
+  "title": "Drugs approved 2006 to 2021",
+  "url": "https://thehealthmaster.com/wp-content/uploads/2022/05/List-of-Drugs-approved-since-2006-to-2021.pdf"
+ },
+ {
+  "names": [
+   "flupentixol",
+   "flupenthixol"
+  ],
+  "text": "Low-strength tablets treat depression, with or without anxiety.",
+  "source": "UK patient leaflet",
+  "title": "Fluanxol",
+  "url": "https://www.medicines.org.uk/emc/files/pil.998.pdf"
+ },
+ {
+  "names": [
+   "tolperisone"
+  ],
+  "text": "Relieves painful spasms of the muscles.",
+  "source": "Indian regulator's approvals (copy)",
+  "title": "Drugs approved 2006 to 2021",
+  "url": "https://thehealthmaster.com/wp-content/uploads/2022/05/List-of-Drugs-approved-since-2006-to-2021.pdf"
+ },
+ {
+  "names": [
+   "eperisone"
+  ],
+  "text": "Used for low back pain and for neck and shoulder pain with muscle tightness.",
+  "source": "Indian regulator's approvals (copy)",
+  "title": "Drugs approved 2006 to 2021",
+  "url": "https://thehealthmaster.com/wp-content/uploads/2022/05/List-of-Drugs-approved-since-2006-to-2021.pdf"
+ },
+ {
+  "names": [
+   "faropenem"
+  ],
+  "text": "An antibiotic for infections of the airways, urinary tract and skin.",
+  "source": "Cipla product page",
+  "title": "Farobact 300 ER",
+  "url": "https://www.ciplamed.com/product-index/farobact-300-er-tablets"
+ },
+ {
+  "names": [
+   "dosulepin"
+  ],
+  "text": "Treats symptoms of depression, especially when anxiety also needs calming.",
+  "source": "UK product information",
+  "title": "Dosulepin",
+  "url": "https://www.medicines.org.uk/emc/product/14303/smpc"
+ },
+ {
+  "names": [
+   "racecadotril"
+  ],
+  "text": "Treats sudden diarrhoea, alongside drinking rehydration fluids.",
+  "source": "Irish product information",
+  "title": "Racecadotril 4 mg/mL",
+  "url": "https://assets.hpra.ie/products/Human/39149/Licence_PA22580-002-001_21102026111610.pdf"
+ },
+ {
+  "names": [
+   "alpha lipoic acid"
+  ],
+  "text": "In India it is approved combined with metformin or methylcobalamin, for nerve damage caused by diabetes.",
+  "source": "Indian regulator's approvals (copy)",
+  "title": "Drugs approved 2006 to 2021",
+  "url": "https://thehealthmaster.com/wp-content/uploads/2022/05/List-of-Drugs-approved-since-2006-to-2021.pdf"
+ },
+ {
+  "names": [
+   "teicoplanin"
+  ],
+  "text": "An antibiotic given by injection or drip for bacterial infections in adults and children.",
+  "source": "UK product information",
+  "title": "Targocid",
+  "url": "https://www.medicines.org.uk/emc/product/2927/smpc"
+ },
+ {
+  "names": [
+   "dapoxetine"
+  ],
+  "text": "Treats premature ejaculation in men aged 18 to 64.",
+  "source": "Indian regulator's approvals (copy)",
+  "title": "Drugs approved 2006 to 2021",
+  "url": "https://thehealthmaster.com/wp-content/uploads/2022/05/List-of-Drugs-approved-since-2006-to-2021.pdf"
+ },
+ {
+  "names": [
+   "ilaprazole"
+  ],
+  "text": "Treats ulcers of the duodenum, the first part of the gut, in adults.",
+  "source": "Indian regulator's approvals (copy)",
+  "title": "Drugs approved 2006 to 2021",
+  "url": "https://thehealthmaster.com/wp-content/uploads/2022/05/List-of-Drugs-approved-since-2006-to-2021.pdf"
+ },
+ {
+  "names": [
+   "riboflavin"
+  ],
+  "text": "Vitamin B2. It helps the body turn food into energy.",
+  "source": "US National Institutes of Health",
+  "title": "Riboflavin",
+  "url": "https://ods.od.nih.gov/factsheets/Riboflavin-Consumer/"
+ },
+ {
+  "names": [
+   "calcium pantothenate",
+   "pantothenic acid",
+   "pantothenate"
+  ],
+  "text": "Vitamin B5. It helps turn the food you eat into energy.",
+  "source": "US National Institutes of Health",
+  "title": "Pantothenic acid",
+  "url": "https://ods.od.nih.gov/factsheets/PantothenicAcid-Consumer/"
+ },
+ {
+  "names": [
+   "biotin"
+  ],
+  "text": "A B vitamin the body needs. It is found in some foods and sold as a supplement.",
+  "source": "US National Institutes of Health",
+  "title": "Biotin",
+  "url": "https://ods.od.nih.gov/factsheets/Biotin-HealthProfessional/"
+ },
+ {
+  "names": [
+   "niacinamide",
+   "nicotinamide"
+  ],
+  "text": "A form of vitamin B3, taken as a supplement when the diet does not give enough.",
+  "source": "US National Institutes of Health",
+  "title": "Niacin",
+  "url": "https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/",
+  "first": true
+ },
+ {
+  "names": [
+   "zinc",
+   "zinc sulphate",
+   "zinc sulfate",
+   "zinc gluconate"
+  ],
+  "text": "In supplements, a mineral that supports the immune system and helps the body make proteins and DNA.",
+  "source": "US National Institutes of Health",
+  "title": "Zinc",
+  "url": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/"
+ },
+ {
+  "names": [
+   "copper",
+   "copper sulphate",
+   "copper sulfate"
+  ],
+  "text": "In supplements, a mineral the body uses to make energy and to handle iron.",
+  "source": "US National Institutes of Health",
+  "title": "Copper",
+  "url": "https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/",
+  "first": true
+ },
+ {
+  "names": [
+   "manganese",
+   "manganese sulphate",
+   "manganese sulfate"
+  ],
+  "text": "In supplements, a mineral the body uses to make energy, protect cells and keep bones strong.",
+  "source": "US National Institutes of Health",
+  "title": "Manganese",
+  "url": "https://ods.od.nih.gov/factsheets/Manganese-Consumer/"
+ },
+ {
+  "names": [
+   "selenium"
+  ],
+  "text": "In supplements, a mineral that supports the thyroid and helps protect cells from damage.",
+  "source": "US National Institutes of Health",
+  "title": "Selenium",
+  "url": "https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/"
+ },
+ {
+  "names": [
+   "chromium",
+   "chromium picolinate"
+  ],
+  "text": "In supplements, a trace mineral. In studies it lowered blood sugar only slightly in people with diabetes.",
+  "source": "US National Institutes of Health",
+  "title": "Chromium",
+  "url": "https://ods.od.nih.gov/factsheets/Chromium-HealthProfessional/"
+ },
+ {
+  "names": [
+   "iodine"
+  ],
+  "text": "In supplements, the mineral the thyroid gland needs to make its hormones.",
+  "source": "US National Institutes of Health",
+  "title": "Iodine",
+  "url": "https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional/"
+ },
+ {
+  "names": [
+   "magnesium"
+  ],
+  "text": "In supplements, a mineral that hundreds of processes in the body need, such as making protein.",
+  "source": "US National Institutes of Health",
+  "title": "Magnesium",
+  "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/"
+ },
+ {
+  "names": [
+   "sodium molybdate",
+   "sodium molybdate(vi)",
+   "molybdenum"
+  ],
+  "text": "A mineral the body uses to process proteins and genetic material such as DNA.",
+  "source": "US National Institutes of Health",
+  "title": "Molybdenum",
+  "url": "https://ods.od.nih.gov/pdf/factsheets/Molybdenum-Consumer.pdf"
+ },
+ {
+  "names": [
+   "vitamin k2"
+  ],
+  "text": "A form of vitamin K, which helps with blood clotting and healthy bones.",
+  "source": "US National Institutes of Health",
+  "title": "Vitamin K",
+  "url": "https://ods.od.nih.gov/factsheets/VitaminK-Consumer/"
+ },
+ {
+  "names": [
+   "hyoscine butylbromide",
+   "butylscopolamine"
+  ],
+  "text": "Relieves stomach cramps, including those of irritable bowel syndrome, and period pain.",
+  "source": "NHS",
+  "title": "Buscopan",
+  "url": "https://www.nhs.uk/medicines/buscopan-hyoscine-butylbromide/"
+ },
+ {
+  "names": [
+   "bacillus clausii spores",
+   "bacillus clausii"
+  ],
+  "text": "Friendly bacteria (a probiotic), used for diarrhoea and other gut problems.",
+  "source": "Medical review",
+  "title": "Bacillus clausii for gastrointestinal disorders",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9525334/"
+ },
+ {
+  "names": [
+   "lactic acid bacillus"
+  ],
+  "text": "Friendly bacteria (a probiotic). Its maker offers it to restore gut bacteria during diarrhoea.",
+  "source": "Sanzyme product page",
+  "title": "Sporlac DS",
+  "url": "https://www.sanzyme.com/sporlac-ds/"
+ },
+ {
+  "names": [
+   "isabgol",
+   "ispaghula",
+   "ispaghula husk",
+   "psyllium husk"
+  ],
+  "text": "A fibre laxative for constipation. It makes poo bigger and softer.",
+  "source": "NHS",
+  "title": "Ispaghula husk",
+  "url": "https://www.nhs.uk/medicines/ispaghula-husk/"
+ },
+ {
+  "names": [
+   "propyphenazone"
+  ],
+  "text": "A painkiller, combined with paracetamol and caffeine for headache, body pain, period pain and fever.",
+  "source": "Saridon product page (Philippines)",
+  "title": "Saridon",
+  "url": "https://www.saridon.com.ph/products/saridon"
+ },
+ {
+  "names": [
+   "chloroxylenol"
+  ],
+  "text": "An antiseptic for cleaning small cuts, bites, grazes and insect stings.",
+  "source": "UK patient leaflet",
+  "title": "Dettol Liquid",
+  "url": "https://www.medicines.org.uk/emc/product/5633/pil"
+ },
+ {
+  "names": [
+   "cetrimide"
+  ],
+  "text": "A mild antiseptic used on minor burns, scalds, cuts and grazes.",
+  "source": "UK patient leaflet",
+  "title": "Antiseptic cream",
+  "url": "https://www.drugs.com/uk/pdf/leaflet/870342.pdf"
+ },
+ {
+  "names": [
+   "2,4-dichlorobenzyl alcohol",
+   "dichlorobenzyl alcohol",
+   "amylmetacresol"
+  ],
+  "text": "Used in lozenges that ease the soreness of mouth and throat infections.",
+  "source": "UK patient leaflet",
+  "title": "Dichlorobenzyl alcohol and amylmetacresol lozenges",
+  "url": "https://www.medicines.org.uk/emc/files/pil.5638.pdf"
+ },
+ {
+  "names": [
+   "dextrose",
+   "glucose"
+  ],
+  "text": "A sugar. Oral rehydration salts combine it with body salts to treat dehydration.",
+  "source": "World Health Organization",
+  "title": "Oral rehydration salts",
+  "url": "https://iris.who.int/bitstream/handle/10665/69227/WHO_FCH_CAH_06.1.pdf"
+ },
+ {
+  "names": [
+   "ferric ammonium citrate"
+  ],
+  "text": "A form of iron, for anaemia caused by too little iron.",
+  "source": "Nigerian regulator",
+  "title": "Dexorange",
+  "url": "https://admin.greenbook.nafdac.gov.ng/uploadImage/smpc_files/2024/09/24/20240924ff6998b0-a1b0-520f-beaf-4d9d4c3c97d3.pdf"
+ },
+ {
+  "names": [
+   "sodium ascorbate"
+  ],
+  "text": "A form of vitamin C, taken as a supplement when the diet does not give enough.",
+  "source": "US National Institutes of Health",
+  "title": "Vitamin C",
+  "url": "https://ods.od.nih.gov/factsheets/VitaminC-Consumer/"
+ },
+ {
+  "names": [
+   "l-methylfolate calcium",
+   "l-methylfolate",
+   "l-methyl folate calcium",
+   "levomefolate"
+  ],
+  "text": "A form of folate, a B vitamin the body needs to make DNA.",
+  "source": "US National Institutes of Health",
+  "title": "Folate",
+  "url": "https://ods.od.nih.gov/factsheets/Folate-Consumer/"
+ },
+ {
+  "names": [
+   "pyridoxal 5 phosphate",
+   "pyridoxal-5-phosphate",
+   "pyridoxal"
+  ],
+  "text": "The active form of vitamin B6, which the body needs for many of its everyday reactions.",
+  "source": "US National Institutes of Health",
+  "title": "Vitamin B6",
+  "url": "https://ods.od.nih.gov/factsheets/VitaminB6-Consumer/"
+ },
+ {
+  "names": [
+   "caffeine"
+  ],
+  "text": "Added to painkillers. It is believed to help them ease a headache faster or better.",
+  "source": "UK product information",
+  "title": "Anadin Extra",
+  "url": "https://www.medicines.org.uk/emc/product/11893/smpc"
+ }
+]
