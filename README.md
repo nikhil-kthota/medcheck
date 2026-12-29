@@ -60,7 +60,7 @@ The dev page is at http://localhost:5173. `npm run api` only works on Windows. E
 
 | What | Source |
 | --- | --- |
-| Indian brands | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset), an unofficial list copied from a pharmacy site |
+| Indian brands | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset), an unofficial list copied from a pharmacy site ([MIT licence](server/engine/data/LICENSE-indian-medicine-dataset.txt)) |
 | US names | RxNorm |
 | Canadian brands | Health Canada's Drug Product Database |
 | European brands | European Medicines Agency |
