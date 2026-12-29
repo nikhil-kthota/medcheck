@@ -91,3 +91,7 @@ You can also look things up from the terminal:
 ./medcheck.exe check "Dolo 650" Combiflam
 ./medcheck.exe ask "Can I drink alcohol?" metformin
 ```
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). The medicine data belongs to the sources listed above.
